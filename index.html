@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>李欣城 Xincheng Li · 项目与研究</title>
+  <meta name="description" content="李欣城的个人主页：音乐编辑与生成 Agent、Diffusion 可控生成、模型后训练与表征、Skills 自进化。项目演示与图文展示卡。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="李欣城 Xincheng Li · 项目与研究">
+  <meta property="og:description" content="音乐编辑与生成 · 可控生成 · 模型后训练 · Agent 与 Skills">
+  <meta property="og:image" content="https://ryukelxc.github.io/assets/music-agent-preview.jpg">
+  <meta property="og:url" content="https://ryukelxc.github.io/">
+  <link rel="canonical" href="https://ryukelxc.github.io/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="wrap header">
+    <a class="name" href="./">李欣城<span>Xincheng Li</span></a>
+    <nav aria-label="主页导航"><a href="#projects">项目展示</a><a href="#research">研究与实践</a><a href="https://github.com/RyukeLXC">GitHub ↗</a><a href="https://www.linkedin.com/in/%E6%AC%A3%E5%9F%8E-%E6%9D%8E-b0440b443/">LinkedIn ↗</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <p class="eyebrow">MUSIC EDITING & GENERATION · MODELS & AGENTS</p>
+      <h1>从模型训练，<br>到可交互的音乐创作。</h1>
+      <p class="intro">我是李欣城，同济大学 2027 届硕士，希望从事音乐编辑 / 生成方向算法工作。曾在阿里巴巴·淘天和 CARIZON 酷睿程实习，实践方向包括 Diffusion 可控生成、模型后训练与表征、Agent 后训练及 Skills 自进化。</p>
+      <p class="intro secondary">目前正在搭建音乐创作与编辑 Agent：通过多轮交互澄清听感反馈，将创作方向整理成完整生成指令，再进入生成、试听与迭代。</p>
+      <div class="actions"><a class="button" href="https://ryukelxc.github.io/music-agent-studio/">观看 Music Agent 演示 <span>↗</span></a><a class="button outline" href="portfolio/">浏览项目展示卡 <span>→</span></a></div>
+      <p class="affiliations">同济大学 <span>·</span> 阿里巴巴 · 淘天集团 <span>·</span> CARIZON 酷睿程</p>
+    </section>
+    <section id="projects" class="section">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>项目展示</h2></div><p>交互演示与图文材料，按需深入。</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-image" href="https://ryukelxc.github.io/music-agent-studio/" aria-label="打开 Music Agent 视频与音频展示"><img src="assets/music-agent-preview.jpg" alt="Music Agent Studio 工作台演示封面" width="1920" height="1200"></a>
+          <div class="project-body"><p class="tag">个人项目 · 交互演示</p><h3><a href="https://ryukelxc.github.io/music-agent-studio/">Music Agent Studio</a></h3><p>从模糊听感反馈到完整生成指令。多轮对话细化歌词与音乐方向，结合四轨试听、歌词时间轴、基础音频工具和版本比较。</p><p class="note">含约 2 分 20 秒视频与三版音频试听。生成式修改目前采用提示词迭代与整首重生成。</p><a class="text-link" href="https://ryukelxc.github.io/music-agent-studio/">观看演示与试听 <span>↗</span></a><a class="sub-link" href="https://github.com/RyukeLXC/music-agent-studio">代码与实现说明 ↗</a></div>
+        </article>
+        <article class="project-card">
+          <a class="project-image diagram" href="portfolio/" aria-label="打开 12 张项目展示卡"><img src="assets/model-training.png" alt="VLM2Vec 多模态表征训练项目展示卡" width="1600" loading="lazy"></a>
+          <div class="project-body"><p class="tag">科研与实习 · 12 张图文卡片</p><h3><a href="portfolio/">可控生成、模型后训练与 Agent</a></h3><p>展示 Diffusion 目标引导、VLM SFT/RL、多维奖励、表征训练与数据筛选，以及 Skills 自进化和领域 Agent 后训练的具体实践。</p><p class="note">卡片区分原始项目贡献与音乐领域应用关联，支持连续浏览与逐卡放大。</p><a class="text-link" href="portfolio/">浏览完整项目展示 <span>→</span></a><a class="sub-link" href="https://ryukelxc.github.io/music-agent-studio/portfolio/">原展示页入口 ↗</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="research" class="section">
+      <div class="section-heading"><div><p class="eyebrow">RESEARCH & PRACTICE</p><h2>研究与实践</h2></div></div>
+      <div class="research-grid">
+        <article><span class="number">01</span><h3>Diffusion 可控生成</h3><p>在自动驾驶场景生成中，结合参考轨迹筛选、目标梯度引导与分阶段去噪，平衡目标要求和生成合理性。</p><a href="portfolio/#card1">目标引导与采样控制 →</a></article>
+        <article><span class="number">02</span><h3>模型后训练与表征</h3><p>VLM 的 SFT / RL、坐标表示、多维奖励与难负例；多模态 embedding 训练、数据构建及样本筛选。</p><a href="portfolio/#card2">训练信号与数据方法 →</a></article>
+        <article><span class="number">03</span><h3>Agent 与 Skills</h3><p>条款级失败归因、成功与失败轨迹对照、受限修改与回归验证，以及多轮工具调用轨迹蒸馏和 SFT / GRPO。</p><a href="portfolio/#card9">评测、归因与后训练 →</a></article>
+      </div>
+    </section>
+    <section class="closing"><p class="eyebrow">LET'S CONNECT</p><h2>关注音乐编辑与生成方向。</h2><p>欢迎围绕可控生成、音乐创作 Agent，以及模型与 Agent 后训练交流。</p><div class="actions"><a class="button outline" href="https://www.linkedin.com/in/%E6%AC%A3%E5%9F%8E-%E6%9D%8E-b0440b443/">LinkedIn ↗</a><a class="button outline" href="https://github.com/RyukeLXC">GitHub ↗</a></div></section>
+  </main>
+  <footer class="wrap footer"><span>李欣城 · Xincheng Li</span><a href="https://ryukelxc.github.io/music-agent-studio/">Music Agent Studio ↗</a><a href="portfolio/">项目展示卡 →</a></footer>
+</body>
+</html>
